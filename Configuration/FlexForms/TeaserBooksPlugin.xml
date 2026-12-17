@@ -11,7 +11,7 @@
                         <config>
                             <type>select</type>
                             <renderType>selectSingle</renderType>
-                            <itemsProcFunc>Extcode\Cart\Hooks\ItemsProcFunc->user_templateLayout</itemsProcFunc>
+                            <itemsProcFunc>Extcode\Books\Hooks\ItemsProcFunc->user_templateLayout</itemsProcFunc>
                             <extKey>books</extKey>
                             <pluginName>TeaserBooks</pluginName>
                             <renderType>selectSingle</renderType>
