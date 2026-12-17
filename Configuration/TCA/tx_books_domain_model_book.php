@@ -137,7 +137,7 @@ return [
         ],
         'endtime' => [
             'exclude' => 1,
-            'label' => 'LLL:EXT:lang/locallang_general.xlf:LGL.endtime',
+            'label' => $_LLL_general . ':LGL.endtime',
             'config' => [
                 'type' => 'datetime',
                 'size' => 13,
