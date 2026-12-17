@@ -9,6 +9,26 @@
    :local:
    :depth: 1
 
+2.0.5
+-----
+
+Compatibility
+~~~~~~~~~~~~~
+
+*  Require typo3/cms-backend and typo3/cms-frontend, which books already uses (`#41 <https://github.com/extcode/books/pull/41>`__, `#43 <https://github.com/extcode/books/pull/43>`__)
+
+Bugfixes
+~~~~~~~~
+
+*  Provide an own itemsProcFunc for the template layouts instead of the one of extcode/cart (`#41 <https://github.com/extcode/books/pull/41>`__)
+*  Remove the import of the deleted TSconfig file (`#43 <https://github.com/extcode/books/pull/43>`__)
+*  Use the existing label for the endtime field of a book (`#43 <https://github.com/extcode/books/pull/43>`__)
+
+Tasks
+~~~~~
+
+*  Fix the package name in a file header (`#43 <https://github.com/extcode/books/pull/43>`__)
+
 2.0.4
 -----
 
