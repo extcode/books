@@ -54,7 +54,8 @@
         "ext-pdo": "*",
         "typo3/cms-core": "^14.3",
         "typo3/cms-extbase": "^14.3",
-        "typo3/cms-fluid": "^14.3"
+        "typo3/cms-fluid": "^14.3",
+        "typo3/cms-frontend": "^14.3"
     },
     "require-dev": {
         "codappix/typo3-php-datasets": "^2.1",
